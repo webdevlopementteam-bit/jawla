@@ -152,6 +152,21 @@ const siteJsonLd = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${oxanium.variable} h-full antialiased`}>
+      <head>
+        <script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=G-Y2JELSPTS1"
+        ></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+        `,
+          }}
+        />
+      </head>
       <body className="min-h-screen flex flex-col m-0 p-0">
         <Navbar />
         <Breadcrumb />
