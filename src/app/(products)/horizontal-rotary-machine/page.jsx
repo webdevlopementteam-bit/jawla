@@ -106,7 +106,7 @@ Horizontal Rotary Machine Supplier In Delhi Ncr         </h3>
         </div>
 
         {/* Sample Packaging Products */}
-        <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 pt-6 sm:pt-8 pb-8 sm:pb-10 md:pb-12">
+        <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 pt-6 sm:pt-8 pb-8 sm:pb-10 ">
           <div className="relative w-full max-w-2xl h-64 sm:h-72 md:h-68 lg:h-80">
             <Image
               src="/PRODUCTS/horizontal-rotary-machine/p2.webp"
@@ -119,7 +119,7 @@ Horizontal Rotary Machine Supplier In Delhi Ncr         </h3>
         </div>
       </section>
 
-      <section className="w-full bg-white font-sans px-4 md:px-8 lg:px-20 pt-10">
+      <section className="w-full bg-white font-sans px-4 md:px-8 lg:px-20 ">
         
       </section>
 

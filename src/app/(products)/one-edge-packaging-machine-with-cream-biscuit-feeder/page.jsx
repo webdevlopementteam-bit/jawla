@@ -123,9 +123,7 @@ export default function ProductDetailSection() {
       </section>
 
       <section className="w-full bg-white font-sans px-4 md:px-8 lg:px-20 pt-10">
-       {/*  <h3 className="text-2xl md:text-3xl font-bold text-black">
-          One-edge Packaging Machine with Cream Biscuit Feeder
-        </h3> */}
+      
       </section>
       <SuppliedProductContent page={suppliedProductContent.creamBiscuit} />
     </>
