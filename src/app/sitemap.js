@@ -37,6 +37,14 @@ const blogRoutes = [
   "/liquid-packaging-machine-supplier-in-delhi-ncr",
 ];
 
+const locationRoutes = [
+  "/ffs-liquid-packaging-machine-in-faridabad",
+  "/horizontal-flow-wrap-pillow-pack-machine-in-gurgaon",
+  "/automatic-family-pack-rusk-packaging-machine-in-noida",
+  "/horizontal-rotary-machine-in-faridabad",
+  "/ffs-half-pneumatic-packaging-machine-in-haryana",
+];
+
 export default function sitemap() {
   const lastModified = new Date();
 
@@ -61,5 +69,12 @@ export default function sitemap() {
     priority: 0.6,
   }));
 
-  return [...staticEntries, ...productEntries, ...blogEntries];
+  const locationEntries = locationRoutes.map((path) => ({
+    url: `${BASE_URL}${path}`,
+    lastModified,
+    changeFrequency: "daily",
+    priority: 0.7,
+  }));
+
+  return [...staticEntries, ...productEntries, ...blogEntries, ...locationEntries];
 }
