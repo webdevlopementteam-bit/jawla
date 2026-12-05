@@ -18,6 +18,31 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Product",
+      "@id": "https://www.jawlaadvancetechnology.com/ffs-half-pneumatic-packaging-machine-in-haryana#product",
+      name: "FFS Half Pneumatic Packaging Machine in Haryana",
+      category: "Half Pneumatic Packaging Machine",
+      image: "https://www.jawlaadvancetechnology.com/PRODUCTS/ffs-half-pneumatic-packaging-machine/p1.webp",
+      description: "Buy FFS Half Pneumatic Packaging Machine in Haryana from Jawla Advance Technology. Pack spices, tea and granules with 2–300 g filling capacity.",
+      brand: { "@type": "Brand", name: "Jawla Advance Technology" },
+      manufacturer: { "@id": "https://www.jawlaadvancetechnology.com/#organization" },
+      additionalProperty: [
+        { "@type": "PropertyValue", name: "Pack size", value: "2 g to 300 g" },
+        { "@type": "PropertyValue", name: "Output", value: "Up to 60 pouches per minute" },
+        { "@type": "PropertyValue", name: "Filling system", value: "Volumetric cup filler" },
+        { "@type": "PropertyValue", name: "Sealing", value: "Centre seal, airtight and leak-proof" },
+      ],
+      offers: {
+        "@type": "Offer",
+        url: "https://www.jawlaadvancetechnology.com/ffs-half-pneumatic-packaging-machine-in-haryana",
+        priceCurrency: "INR",
+        price: "250000",
+        availability: "https://schema.org/InStock",
+        itemCondition: "https://schema.org/NewCondition",
+        seller: { "@id": "https://www.jawlaadvancetechnology.com/#organization" },
+      },
+    },
+    {
       "@type": "BreadcrumbList",
       itemListElement: [
         {

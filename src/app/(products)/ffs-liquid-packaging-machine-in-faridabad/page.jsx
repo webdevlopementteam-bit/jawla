@@ -15,6 +15,36 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Product",
+      "@id": "https://www.jawlaadvancetechnology.com/ffs-liquid-packaging-machine-in-faridabad#product",
+      name: "FFS Liquid Packaging Machine in Faridabad",
+      category: "Liquid Packaging Machine",
+      image: "https://www.jawlaadvancetechnology.com/PRODUCTS/ffs-liquid-packaging-machine/p1.webp",
+      description: "Buy FFS Liquid Packaging Machine in Faridabad from Jawla Advance Technology. Get automatic liquid filling, sealing and reliable packaging solutions.",
+      brand: { "@type": "Brand", name: "Jawla Advance Technology" },
+      manufacturer: { "@id": "https://www.jawlaadvancetechnology.com/#organization" },
+      additionalProperty: [
+        { "@type": "PropertyValue", name: "Filling range", value: "2 ml to 100 ml" },
+        { "@type": "PropertyValue", name: "Output", value: "50 to 60 pouches per minute" },
+        { "@type": "PropertyValue", name: "Dosing system", value: "Piston dosing" },
+        { "@type": "PropertyValue", name: "Contact parts", value: "Anti-corrosion stainless steel" },
+      ],
+      offers: {
+        "@type": "Offer",
+        url: "https://www.jawlaadvancetechnology.com/ffs-liquid-packaging-machine-in-faridabad",
+        priceCurrency: "INR",
+        price: "0",
+        priceSpecification: {
+          "@type": "PriceSpecification",
+          priceCurrency: "INR",
+          description: "Price upon request / Custom quotation based on machine configuration",
+        },
+        availability: "https://schema.org/InStock",
+        itemCondition: "https://schema.org/NewCondition",
+        seller: { "@id": "https://www.jawlaadvancetechnology.com/#organization" },
+      },
+    },
+    {
       "@type": "BreadcrumbList",
       itemListElement: [
         {

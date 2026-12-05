@@ -18,6 +18,31 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Product",
+      "@id": "https://www.jawlaadvancetechnology.com/horizontal-flow-wrap-pillow-pack-machine-in-gurgaon#product",
+      name: "Horizontal Flow Wrap Pillow Pack Machine in Gurgaon",
+      category: "Horizontal Flow Wrap Machine",
+      image: "https://www.jawlaadvancetechnology.com/PRODUCTS/horizontal-flow-wrap-pillow-pack-machine/p1.webp",
+      description: "Buy Horizontal Flow Wrap Pillow Pack Machine in Gurgaon from Jawla Advance Technology. Get efficient packaging solutions at ₹6 lakh per unit.",
+      brand: { "@type": "Brand", name: "Jawla Advance Technology" },
+      manufacturer: { "@id": "https://www.jawlaadvancetechnology.com/#organization" },
+      additionalProperty: [
+        { "@type": "PropertyValue", name: "Pack style", value: "Pillow pack, family pack, tray pack" },
+        { "@type": "PropertyValue", name: "Film", value: "Heat-sealable laminated roll film up to 550 mm wide" },
+        { "@type": "PropertyValue", name: "Sealing", value: "Continuous sealing, leak-proof and tamper-resistant" },
+        { "@type": "PropertyValue", name: "Contact parts", value: "High-grade stainless steel" },
+      ],
+      offers: {
+        "@type": "Offer",
+        url: "https://www.jawlaadvancetechnology.com/horizontal-flow-wrap-pillow-pack-machine-in-gurgaon",
+        priceCurrency: "INR",
+        price: "600000",
+        availability: "https://schema.org/InStock",
+        itemCondition: "https://schema.org/NewCondition",
+        seller: { "@id": "https://www.jawlaadvancetechnology.com/#organization" },
+      },
+    },
+    {
       "@type": "BreadcrumbList",
       itemListElement: [
         {

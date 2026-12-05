@@ -18,6 +18,31 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Product",
+      "@id": "https://www.jawlaadvancetechnology.com/automatic-family-pack-rusk-packaging-machine-in-noida#product",
+      name: "Automatic Family Pack Rusk Packaging Machine in Noida",
+      category: "Rusk Packaging Machine",
+      image: "https://www.jawlaadvancetechnology.com/PRODUCTS/best-automatic-family-pack-rusk-packaging-machine/p1.webp",
+      description: "Looking for a family pack rusk packaging machine in Noida? Jawla Advance Technology offers 50–400 g packing with output up to 60 packs per minute.",
+      brand: { "@type": "Brand", name: "Jawla Advance Technology" },
+      manufacturer: { "@id": "https://www.jawlaadvancetechnology.com/#organization" },
+      additionalProperty: [
+        { "@type": "PropertyValue", name: "Pack size", value: "50 g to 400 g family packs" },
+        { "@type": "PropertyValue", name: "Output", value: "Up to 60 packs per minute" },
+        { "@type": "PropertyValue", name: "Feeding", value: "Automatic, with pushing chain and feeder belt" },
+        { "@type": "PropertyValue", name: "Sealing", value: "Centre seal with front and back sealing" },
+      ],
+      offers: {
+        "@type": "Offer",
+        url: "https://www.jawlaadvancetechnology.com/automatic-family-pack-rusk-packaging-machine-in-noida",
+        priceCurrency: "INR",
+        price: "750000",
+        availability: "https://schema.org/InStock",
+        itemCondition: "https://schema.org/NewCondition",
+        seller: { "@id": "https://www.jawlaadvancetechnology.com/#organization" },
+      },
+    },
+    {
       "@type": "BreadcrumbList",
       itemListElement: [
         {

@@ -16,6 +16,35 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Product",
+      "@id": "https://www.jawlaadvancetechnology.com/horizontal-rotary-machine-in-faridabad#product",
+      name: "Horizontal Rotary Machine in Faridabad",
+      category: "Rotary Pouch Packing Machine",
+      image: "https://www.jawlaadvancetechnology.com/PRODUCTS/horizontal-rotary-machine/p1.webp",
+      description: "Looking for a horizontal rotary machine in Faridabad? Get packaging solutions for tea, spices, sugar and powders from Jawla Advance Technology.",
+      brand: { "@type": "Brand", name: "Jawla Advance Technology" },
+      manufacturer: { "@id": "https://www.jawlaadvancetechnology.com/#organization" },
+      additionalProperty: [
+        { "@type": "PropertyValue", name: "Mechanism", value: "Rotary forming, filling and sealing" },
+        { "@type": "PropertyValue", name: "Typical products", value: "Tea, sugar, spices, washing powder, mouth freshener, pan masala" },
+        { "@type": "PropertyValue", name: "Body", value: "Powder coated" },
+      ],
+      offers: {
+        "@type": "Offer",
+        url: "https://www.jawlaadvancetechnology.com/horizontal-rotary-machine-in-faridabad",
+        priceCurrency: "INR",
+        price: "0",
+        priceSpecification: {
+          "@type": "PriceSpecification",
+          priceCurrency: "INR",
+          description: "Price upon request / Custom quotation based on machine configuration",
+        },
+        availability: "https://schema.org/InStock",
+        itemCondition: "https://schema.org/NewCondition",
+        seller: { "@id": "https://www.jawlaadvancetechnology.com/#organization" },
+      },
+    },
+    {
       "@type": "BreadcrumbList",
       itemListElement: [
         {
