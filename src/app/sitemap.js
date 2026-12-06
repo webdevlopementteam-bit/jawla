@@ -43,6 +43,8 @@ const locationRoutes = [
   "/automatic-family-pack-rusk-packaging-machine-in-noida",
   "/horizontal-rotary-machine-in-faridabad",
   "/ffs-half-pneumatic-packaging-machine-in-haryana",
+  "/one-edge-packaging-machine-with-cream-biscuit-feeder-in-noida",
+  "/hotel-pack-packaging-machine-in-faridabad",
 ];
 
 export default function sitemap() {
