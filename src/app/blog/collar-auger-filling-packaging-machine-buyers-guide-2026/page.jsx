@@ -4,7 +4,7 @@ import BlogForm from "@/components/BlogForm";
 
 export const metadata = {
   alternates: {
-    canonical: "/collar-auger-filling-packaging-machine-buyers-guide-2026",
+    canonical: "/blog/collar-auger-filling-packaging-machine-buyers-guide-2026",
   },
   title: "best Collar Auger Filling Packaging Machine Manufacturer in Delhi",
   description:
@@ -22,11 +22,11 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id":
-        "https://www.jawlaadvancetechnology.com/collar-auger-filling-packaging-machine-buyers-guide-2026/#article",
+        "https://www.jawlaadvancetechnology.com/blog/collar-auger-filling-packaging-machine-buyers-guide-2026/#article",
       isPartOf: {
         "@type": "WebPage",
         "@id":
-          "https://www.jawlaadvancetechnology.com/collar-auger-filling-packaging-machine-buyers-guide-2026/#webpage",
+          "https://www.jawlaadvancetechnology.com/blog/collar-auger-filling-packaging-machine-buyers-guide-2026/#webpage",
       },
       headline: "Collar Auger Filling Packaging Machine: Complete Buyer's Guide 2026",
       description:
@@ -46,7 +46,7 @@ const jsonLd = {
         },
       },
       mainEntityOfPage:
-        "https://www.jawlaadvancetechnology.com/collar-auger-filling-packaging-machine-buyers-guide-2026",
+        "https://www.jawlaadvancetechnology.com/blog/collar-auger-filling-packaging-machine-buyers-guide-2026",
     },
     {
       "@type": "BreadcrumbList",
@@ -61,13 +61,13 @@ const jsonLd = {
           "@type": "ListItem",
           position: 2,
           name: "Blog",
-          item: "https://www.jawlaadvancetechnology.com/blog",
+          item: "https://www.jawlaadvancetechnology.com/blogs",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "Collar Auger Filling Packaging Machine: Complete Buyer's Guide 2026",
-          item: "https://www.jawlaadvancetechnology.com/collar-auger-filling-packaging-machine-buyers-guide-2026",
+          item: "https://www.jawlaadvancetechnology.com/blog/collar-auger-filling-packaging-machine-buyers-guide-2026",
         },
       ],
     },
@@ -343,7 +343,7 @@ export default function CollarAugerBuyersGuide() {
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] sm:text-xs md:text-sm text-gray-500 font-semibold tracking-wider uppercase mb-6 sm:mb-2">
           <span>JAWLA ADVANCE TECHNOLOGY</span> <span>/</span>{" "}
           <span>NOVEMBER 18, 2026</span> <span>/</span>{" "}
-          <Link href="/blog" className="hover:text-red-500 transition-colors">
+          <Link href="/blogs" className="hover:text-red-500 transition-colors">
             BLOG
           </Link>
         </div>

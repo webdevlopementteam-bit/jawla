@@ -3,7 +3,7 @@ import Link from "next/link";
 import { blogPosts } from "@/lib/data";
 
 export const metadata = {
-  alternates: { canonical: "/blog" },
+  alternates: { canonical: "/blogs" },
   title: "Packaging Machine Buyer Guides & Insights",
   description:
     "Expert packaging machinery buying guides, FFS machine operating tips, and packaging automation insights by Jawla Advance Technology engineers.",
@@ -29,7 +29,7 @@ export default function BlogGrid() {
         )}
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {blogPosts.map((post) => (
+          {[...blogPosts].reverse().map((post) => (
             <article
               key={post.id}
               className="bg-white rounded-sm shadow-sm border border-gray-100 flex flex-col justify-between p-6 transition-all duration-300 hover:shadow-md"

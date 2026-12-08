@@ -249,12 +249,12 @@ export default function Navbar() {
 
             <li>
               <Link
-                href="/blog"
+                href="/blogs"
                 className={`${navLinkClass} min-[1020px]:text-[11px] xl:text-[14px] font-semibold ${
-                  pathname === "/blog" ? "text-[#FF474A]" : "text-gray-800"
+                  pathname === "/blogs" ? "text-[#FF474A]" : "text-gray-800"
                 }`}
               >
-                Blog
+                Blogs
               </Link>
             </li>
 
@@ -570,15 +570,15 @@ export default function Navbar() {
                   {/* BLOG */}
                   <li>
                     <Link
-                      href="/blog"
+                      href="/blogs"
                       onClick={closeMobileMenu}
                       className={`${mobileLinkClass} ${
-                        pathname === "/blog"
+                        pathname === "/blogs"
                           ? "!text-[#FF474A] bg-white/10"
                           : ""
                       }`}
                     >
-                      Blog
+                      Blogs
                     </Link>
                   </li>
 

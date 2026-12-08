@@ -70,6 +70,33 @@ const nextConfig = {
         destination: "/one-edge-biscuit-packaging-machine",
         permanent: true,
       },
+      {
+        source: "/blog",
+        destination: "/blogs",
+        permanent: true,
+      },
+      {
+        source: "/one-edge-biscuit-packaging-machine-buyers-guide",
+        destination: "/blog/one-edge-biscuit-packaging-machine-buyers-guide",
+        permanent: true,
+      },
+      {
+        source: "/collar-auger-filling-packaging-machine-buyers-guide-2026",
+        destination:
+          "/blog/collar-auger-filling-packaging-machine-buyers-guide-2026",
+        permanent: true,
+      },
+      {
+        source: "/liquid-packaging-machine-supplier-in-delhi-ncr",
+        destination: "/blog/liquid-packaging-machine-supplier-in-delhi-ncr",
+        permanent: true,
+      },
+      {
+        source: "/packaging-automation-food-manufacturing-efficiency",
+        destination:
+          "/blog/packaging-automation-food-manufacturing-efficiency",
+        permanent: true,
+      },
     ];
   },
 };

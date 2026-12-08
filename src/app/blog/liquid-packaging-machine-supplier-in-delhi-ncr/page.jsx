@@ -4,7 +4,7 @@ import BlogForm from "@/components/BlogForm";
 
 export const metadata = {
   alternates: {
-    canonical: "/liquid-packaging-machine-supplier-in-delhi-ncr",
+    canonical: "/blog/liquid-packaging-machine-supplier-in-delhi-ncr",
   },
   title: "Best Liquid Packaging Machine Supplier in Delhi NCR",
   description:
@@ -22,11 +22,11 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id":
-        "https://www.jawlaadvancetechnology.com/liquid-packaging-machine-supplier-in-delhi-ncr/#article",
+        "https://www.jawlaadvancetechnology.com/blog/liquid-packaging-machine-supplier-in-delhi-ncr/#article",
       isPartOf: {
         "@type": "WebPage",
         "@id":
-          "https://www.jawlaadvancetechnology.com/liquid-packaging-machine-supplier-in-delhi-ncr/#webpage",
+          "https://www.jawlaadvancetechnology.com/blog/liquid-packaging-machine-supplier-in-delhi-ncr/#webpage",
       },
       headline: "Complete Guide to Purchasing a Liquid Packaging Machine in Delhi NCR",
       description:
@@ -46,7 +46,7 @@ const jsonLd = {
         },
       },
       mainEntityOfPage:
-        "https://www.jawlaadvancetechnology.com/liquid-packaging-machine-supplier-in-delhi-ncr",
+        "https://www.jawlaadvancetechnology.com/blog/liquid-packaging-machine-supplier-in-delhi-ncr",
     },
     {
       "@type": "BreadcrumbList",
@@ -61,13 +61,13 @@ const jsonLd = {
           "@type": "ListItem",
           position: 2,
           name: "Blog",
-          item: "https://www.jawlaadvancetechnology.com/blog",
+          item: "https://www.jawlaadvancetechnology.com/blogs",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "Complete Guide to Purchasing a Liquid Packaging Machine in Delhi NCR",
-          item: "https://www.jawlaadvancetechnology.com/liquid-packaging-machine-supplier-in-delhi-ncr",
+          item: "https://www.jawlaadvancetechnology.com/blog/liquid-packaging-machine-supplier-in-delhi-ncr",
         },
       ],
     },
@@ -217,7 +217,7 @@ export default function LiquidPackagingMachineSupplierGuide() {
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] sm:text-xs md:text-sm text-gray-500 font-semibold tracking-wider uppercase mb-6 sm:mb-2">
           <span>JAWLA ADVANCE TECHNOLOGY</span> <span>/</span>{" "}
           <span>NOVEMBER 20, 2026</span> <span>/</span>{" "}
-          <Link href="/blog" className="hover:text-red-500 transition-colors">
+          <Link href="/blogs" className="hover:text-red-500 transition-colors">
             BLOG
           </Link>
         </div>

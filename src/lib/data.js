@@ -363,7 +363,7 @@ export const blogPosts = [
       "If you make biscuits, packing is often the slowest step on your line. Learn how a one-edge biscuit packaging machine works, what to check before you buy, and what affects the price...",
     author: "JAWLA ADVANCE TECHNOLOGY",
     date: "OCTOBER 24, 2026",
-    slug: "/one-edge-biscuit-packaging-machine-buyers-guide",
+    slug: "/blog/one-edge-biscuit-packaging-machine-buyers-guide",
   },
   {
     id: 2,
@@ -374,7 +374,7 @@ export const blogPosts = [
       "A collar auger filling packaging machine fills dry powders into bottles, jars, cans and pouches using a rotating auger screw. Learn how it works, types, price factors and how to choose...",
     author: "JAWLA ADVANCE TECHNOLOGY",
     date: "NOVEMBER 18, 2026",
-    slug: "/collar-auger-filling-packaging-machine-buyers-guide-2026",
+    slug: "/blog/collar-auger-filling-packaging-machine-buyers-guide-2026",
   },
   {
     id: 3,
@@ -385,7 +385,18 @@ export const blogPosts = [
       "Buying the right Liquid Packaging Machine is an important investment for manufacturers that pack water, edible oil, juices, sauces, syrups, shampoo and liquid soap. Learn what to check before you buy...",
     author: "JAWLA ADVANCE TECHNOLOGY",
     date: "NOVEMBER 20, 2026",
-    slug: "/liquid-packaging-machine-supplier-in-delhi-ncr",
+    slug: "/blog/liquid-packaging-machine-supplier-in-delhi-ncr",
+  },
+  {
+    id: 4,
+    category: "BLOG",
+    title: "How Multi-Head Weighing Technology Reduces Product Wastage in Food Packaging",
+    image: "/blog/p9.webp",
+    excerpt:
+      "A pack printed 200 grams but actually holding 212 is a quiet, everyday leak in food factories. Learn where product wastage comes from, how multi-head weighing works, and how to choose the right machine...",
+    author: "JAWLA ADVANCE TECHNOLOGY",
+    date: "DECEMBER 8, 2026",
+    slug: "/blog/packaging-automation-food-manufacturing-efficiency",
   },
 ];
 

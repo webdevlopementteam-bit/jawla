@@ -4,7 +4,7 @@ const staticRoutes = [
   { path: "/", priority: 1, changeFrequency: "daily" },
   { path: "/about-us", priority: 0.8, changeFrequency: "daily" },
   { path: "/applications", priority: 0.7, changeFrequency: "daily" },
-  { path: "/blog", priority: 0.7, changeFrequency: "daily" },
+  { path: "/blogs", priority: 0.7, changeFrequency: "daily" },
   { path: "/contact", priority: 0.6, changeFrequency: "daily" },
   { path: "/news-exhibition", priority: 0.6, changeFrequency: "daily" },
   { path: "/our-clients", priority: 0.5, changeFrequency: "daily" },
@@ -32,9 +32,10 @@ const productRoutes = [
 ];
 
 const blogRoutes = [
-  "/one-edge-biscuit-packaging-machine-buyers-guide",
-  "/collar-auger-filling-packaging-machine-buyers-guide-2026",
-  "/liquid-packaging-machine-supplier-in-delhi-ncr",
+  "/blog/one-edge-biscuit-packaging-machine-buyers-guide",
+  "/blog/collar-auger-filling-packaging-machine-buyers-guide-2026",
+  "/blog/liquid-packaging-machine-supplier-in-delhi-ncr",
+  "/blog/packaging-automation-food-manufacturing-efficiency",
 ];
 
 const locationRoutes = [

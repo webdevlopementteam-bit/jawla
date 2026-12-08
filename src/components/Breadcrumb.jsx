@@ -15,7 +15,7 @@ const pageNames = {
   "/services-and-spares": "Services & Spares",
   "/our-clients": "Our Clients",
   "/news-exhibition": "News/Exhibition",
-  "/blog": "Blog",
+  "/blogs": "Blogs",
   "/contact": "Contact Us",
   "/contact-us": "Contact Us",
 };

@@ -4,7 +4,7 @@ import BlogForm from "@/components/BlogForm";
 
 export const metadata = {
   alternates: {
-    canonical: "/one-edge-biscuit-packaging-machine-buyers-guide",
+    canonical: "/blog/one-edge-biscuit-packaging-machine-buyers-guide",
   },
   title: "Buying a One-Edge Biscuit Packaging Machine? Read This First",
   description:
@@ -21,11 +21,11 @@ const jsonLd = {
     {
       "@type": "Article",
       "@id":
-        "https://www.jawlaadvancetechnology.com/one-edge-biscuit-packaging-machine-buyers-guide/#article",
+        "https://www.jawlaadvancetechnology.com/blog/one-edge-biscuit-packaging-machine-buyers-guide/#article",
       isPartOf: {
         "@type": "WebPage",
         "@id":
-          "https://www.jawlaadvancetechnology.com/one-edge-biscuit-packaging-machine-buyers-guide/#webpage",
+          "https://www.jawlaadvancetechnology.com/blog/one-edge-biscuit-packaging-machine-buyers-guide/#webpage",
       },
       headline:
         "One-Edge Biscuit Packaging Machine: Complete Buyer's Guide In 2026",
@@ -46,7 +46,7 @@ const jsonLd = {
         },
       },
       mainEntityOfPage:
-        "https://www.jawlaadvancetechnology.com/one-edge-biscuit-packaging-machine-buyers-guide",
+        "https://www.jawlaadvancetechnology.com/blog/one-edge-biscuit-packaging-machine-buyers-guide",
     },
     {
       "@type": "BreadcrumbList",
@@ -61,13 +61,13 @@ const jsonLd = {
           "@type": "ListItem",
           position: 2,
           name: "Blog",
-          item: "https://www.jawlaadvancetechnology.com/blog",
+          item: "https://www.jawlaadvancetechnology.com/blogs",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "One-Edge Biscuit Packaging Machine: Complete Buyer's Guide In 2026",
-          item: "https://www.jawlaadvancetechnology.com/one-edge-biscuit-packaging-machine-buyers-guide",
+          item: "https://www.jawlaadvancetechnology.com/blog/one-edge-biscuit-packaging-machine-buyers-guide",
         },
       ],
     },
@@ -304,7 +304,7 @@ export default function OneEdgeBiscuitBuyersGuide() {
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] sm:text-xs md:text-sm text-gray-500 font-semibold tracking-wider uppercase mb-6 sm:mb-2">
           <span>JAWLA ADVANCE TECHNOLOGY</span> <span>/</span>{" "}
           <span>OCTOBER 24, 2026</span> <span>/</span>{" "}
-          <Link href="/blog" className="hover:text-red-500 transition-colors">
+          <Link href="/blogs" className="hover:text-red-500 transition-colors">
             BLOG
           </Link>
         </div>
