@@ -398,6 +398,17 @@ export const blogPosts = [
     date: "DECEMBER 8, 2026",
     slug: "/blog/packaging-automation-food-manufacturing-efficiency",
   },
+  {
+    id: 5,
+    category: "BLOG",
+    title: "How to Maintain Biscuit and Rusk Quality During Automated Packaging",
+    image: "/blog/p10.webp",
+    excerpt:
+      "Maintaining biscuit and rusk quality during automated packaging requires proper machine selection, controlled speed, accurate sealing and regular maintenance. Learn the key practices that protect freshness and reduce breakage...",
+    author: "JAWLA ADVANCE TECHNOLOGY",
+    date: "DECEMBER 9, 2026",
+    slug: "/blog/maintain-biscuit-rusk-quality-automated-packaging",
+  },
 ];
 
 // blog data

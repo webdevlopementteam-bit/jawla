@@ -36,6 +36,7 @@ const blogRoutes = [
   "/blog/collar-auger-filling-packaging-machine-buyers-guide-2026",
   "/blog/liquid-packaging-machine-supplier-in-delhi-ncr",
   "/blog/packaging-automation-food-manufacturing-efficiency",
+  "/blog/maintain-biscuit-rusk-quality-automated-packaging",
 ];
 
 const locationRoutes = [
