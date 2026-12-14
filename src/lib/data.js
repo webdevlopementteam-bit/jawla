@@ -409,6 +409,17 @@ export const blogPosts = [
     date: "DECEMBER 9, 2026",
     slug: "/blog/maintain-biscuit-rusk-quality-automated-packaging",
   },
+  {
+    id: 6,
+    category: "BLOG",
+    title: "How Packaging Automation Helps Food Manufacturing Businesses Increase Production Efficiency",
+    image: "/blog/p11.jpeg",
+    excerpt:
+      "Running a food manufacturing unit is not easy. Orders keep coming, deadlines are tight, and customers expect every pack to look neat, fresh and perfectly sealed...",
+    author: "JAWLA ADVANCE TECHNOLOGY",
+    date: "DECEMBER 14, 2026",
+    slug: "/blog/packaging-machine-food-manufacturing-efficiency",
+  },
 ];
 
 // blog data

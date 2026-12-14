@@ -37,6 +37,7 @@ const blogRoutes = [
   "/blog/liquid-packaging-machine-supplier-in-delhi-ncr",
   "/blog/packaging-automation-food-manufacturing-efficiency",
   "/blog/maintain-biscuit-rusk-quality-automated-packaging",
+  "/blog/packaging-machine-food-manufacturing-efficiency",
 ];
 
 const locationRoutes = [
