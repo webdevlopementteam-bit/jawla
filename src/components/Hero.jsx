@@ -23,14 +23,14 @@ export default function Hero() {
       <div className="relative z-10 max-w-7xl mx-auto w-full">
         {/* SEO Kicker */}
         <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.2em] text-[#EC1C2C] mb-2 sm:mb-3">
-          Best Packaging Machine Manufacturer &bull; Delhi NCR, India
+          WELCOME TO JAWLA ADVANCE TECHNOLOGY LLP
         </p>
 
         {/* Main Heading as H1 */}
         <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold uppercase tracking-tight leading-tight mb-5 sm:mb-6 lg:mb-8">
-          WELCOME TO <span className="text-[#EC1C2C]">JAWLA ADVANCE</span>
+         Best Packaging <span className="text-[#EC1C2C]">Machine Manufacturer</span>
           <br />
-          <span className="text-[#EC1C2C]">TECHNOLOGY LLP</span>
+          <span className="text-[#EC1C2C]">Delhi NCR, India</span>
         </h1>
 
         {/* Two Column Layout */}
