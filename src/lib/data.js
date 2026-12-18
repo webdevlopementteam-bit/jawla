@@ -420,6 +420,61 @@ export const blogPosts = [
     date: "DECEMBER 14, 2026",
     slug: "/blog/packaging-machine-food-manufacturing-efficiency",
   },
+  {
+    id: 7,
+    category: "BLOG",
+    title: "Packaging Machine Price in India: What Really Decides the Cost",
+    image: "/blog/p12.webp",
+    excerpt:
+      "Ask five suppliers for a packaging machine price in India and you will get five different numbers. Learn what actually moves the price, from machine type and speed to filling system and pouch style...",
+    author: "JAWLA ADVANCE TECHNOLOGY",
+    date: "DECEMBER 10, 2026",
+    slug: "/blog/packaging-machine-price-in-india",
+  },
+  {
+    id: 8,
+    category: "BLOG",
+    title: "Automatic vs Semi-Automatic Packaging Machine: Which One Is Right for Your Business?",
+    image: "/blog/p13.webp",
+    excerpt:
+      "Should you go for a fully automatic machine or save money with a semi-automatic one? Compare output, labour, pack quality, cost and space to find the right fit for your business...",
+    author: "JAWLA ADVANCE TECHNOLOGY",
+    date: "DECEMBER 12, 2026",
+    slug: "/blog/automatic-vs-semi-automatic-packaging-machine",
+  },
+  {
+    id: 9,
+    category: "BLOG",
+    title: "Namkeen Packing Machine: How to Pack Bhujia and Snacks Without Breakage or Oil Leaks",
+    image: "/blog/p14.webp",
+    excerpt:
+      "Namkeen is bulky, uneven and oily, which makes it one of the hardest products to pack. Learn how to choose the right namkeen packing machine and avoid breakage, oil leaks and weight errors...",
+    author: "JAWLA ADVANCE TECHNOLOGY",
+    date: "DECEMBER 15, 2026",
+    slug: "/blog/namkeen-packing-machine-guide",
+  },
+  {
+    id: 10,
+    category: "BLOG",
+    title: "Masala Packing Machine Guide: How to Pack Spice Powders Without Dust, Lumps or Weight Errors",
+    image: "/blog/p15.webp",
+    excerpt:
+      "Spice powders are some of the most troublesome products to pack. Learn how a masala packing machine controls dust, lumps and weight errors for clean, accurate packs...",
+    author: "JAWLA ADVANCE TECHNOLOGY",
+    date: "DECEMBER 16, 2026",
+    slug: "/blog/masala-powder-packing-machine",
+  },
+  {
+    id: 11,
+    category: "BLOG",
+    title: "Why Is My Pouch Sealing Weak? 8 Common FFS Machine Problems and How to Fix Them",
+    image: "/blog/p16.webp",
+    excerpt:
+      "Struggling with pouch sealing problems? This packaging machine troubleshooting guide covers 8 common causes of weak or leaking seals and simple ways to fix them...",
+    author: "JAWLA ADVANCE TECHNOLOGY",
+    date: "DECEMBER 17, 2026",
+    slug: "/blog/pouch-sealing-problems-ffs-machine",
+  },
 ];
 
 // blog data

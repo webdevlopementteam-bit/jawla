@@ -38,6 +38,11 @@ const blogRoutes = [
   "/blog/packaging-automation-food-manufacturing-efficiency",
   "/blog/maintain-biscuit-rusk-quality-automated-packaging",
   "/blog/packaging-machine-food-manufacturing-efficiency",
+  "/blog/packaging-machine-price-in-india",
+  "/blog/automatic-vs-semi-automatic-packaging-machine",
+  "/blog/namkeen-packing-machine-guide",
+  "/blog/masala-powder-packing-machine",
+  "/blog/pouch-sealing-problems-ffs-machine",
 ];
 
 const locationRoutes = [
