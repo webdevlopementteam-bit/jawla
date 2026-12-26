@@ -55,6 +55,14 @@ const locationRoutes = [
   "/hotel-pack-packaging-machine-in-faridabad",
 ];
 
+const manufacturerLocationRoutes = [
+  "/packaging-machine-manufacturer-in-delhi",
+  "/packaging-machine-manufacturer-in-noida",
+  "/packaging-machine-manufacturer-in-gurugram",
+  "/packaging-machine-manufacturer-in-faridabad",
+  "/packaging-machine-manufacturer-in-ghaziabad",
+];
+
 export default function sitemap() {
   const lastModified = new Date();
 
@@ -86,5 +94,18 @@ export default function sitemap() {
     priority: 0.7,
   }));
 
-  return [...staticEntries, ...productEntries, ...blogEntries, ...locationEntries];
+  const manufacturerLocationEntries = manufacturerLocationRoutes.map((path) => ({
+    url: `${BASE_URL}${path}`,
+    lastModified,
+    changeFrequency: "daily",
+    priority: 0.7,
+  }));
+
+  return [
+    ...staticEntries,
+    ...productEntries,
+    ...blogEntries,
+    ...locationEntries,
+    ...manufacturerLocationEntries,
+  ];
 }
